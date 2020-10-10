@@ -1,2 +1,1 @@
-TouresBalon
-Pontificia Universidad Javeriana
+TouresBalon - Pontificia Universidad Javeriana -Especialización Arquitectura Empresarial de Software - 2020
